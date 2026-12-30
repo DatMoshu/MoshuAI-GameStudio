@@ -2,7 +2,9 @@
 
 A courier can sprint across a closing lock gate for a bonus or wait and protect a fragile parcel. A cart briefly hides the warning lamp. Does raising the lamp help the player take an informed risk?
 
-## Try the decision without an engine
+This exercise tests whether the signal is readable. With equally likely timers, a blind dash and a safe wait each average one token. Once the lamp is clear the best move is obvious. Use [One Channel](one_channel.md) to test a decision with competing costs.
+
+## Try the cue without an engine
 
 Draw a road with a gate three steps away. Put a coin on the starting point. Each turn the courier can advance one step or wait for the safe crossing. Crossing before the gate locks earns two tokens. Waiting ends the trip safely for one. If the gate locks during the dash, the parcel breaks and earns nothing.
 

@@ -1,6 +1,6 @@
 # Maker and integrator
 
-Start with a disposable save and the simplest playable version of the choice. Keep the owner’s other work intact. Note the base revision, the candidate, the build, inputs and exact restart steps.
+Start with a disposable save and the simplest playable version of the choice. Make the cue under test real. For example, if players must identify a surface by sound, compare their answers in a blind listening test. A timing log measures latency only. Keep the owner’s other work intact. Note the base revision, the candidate, the build, inputs and exact restart steps.
 
 | Discipline | First question | Useful evidence |
 |---|---|---|

@@ -13,7 +13,7 @@ Pick one player question. Use the [core brief](studio/core-brief.md) if the answ
 
 Each profile is a prompt you may consult. Use the three basic guides first. No agent runs automatically.
 
-- [experience-director](.claude/agents/experience-director.md) — Set a player outcome and stop condition before the first build.
+- [experience-director](.claude/agents/experience-director.md) — Draft a player outcome and stop condition for the owner to decide.
 - [elegance-systems-architect](.claude/agents/elegance-systems-architect.md) — Find rules whose removal might preserve the experience.
 - [decision-balance-theorist](.claude/agents/decision-balance-theorist.md) — Check risky choices for dominant strategies and hidden information.
 - [narrative-world-weaver](.claude/agents/narrative-world-weaver.md) — Connect the world fiction to a readable consequence.
