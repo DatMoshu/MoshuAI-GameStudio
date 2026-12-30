@@ -1,0 +1,11 @@
+.studio/
+*.sqlite*
+*.db*
+*.pdf
+.env*
+__pycache__/
+*.pyc
+.venv/
+runs/
+captures/
+private/

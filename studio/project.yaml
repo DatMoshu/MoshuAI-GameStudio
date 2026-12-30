@@ -1,0 +1,8 @@
+name: "Last Crossing"
+question: "Can a courier judge whether to risk the closing gate?"
+target_device: "Choose a test device"
+input: "Keyboard or controller"
+baseline: "Stationary lamp"
+variant: "Lift the lamp above the cart"
+budget_minutes: 45
+review: "Use the local board for current status"

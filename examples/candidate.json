@@ -1,0 +1,9 @@
+{
+  "id": 2,
+  "attempt": 1,
+  "revision": "sample-3",
+  "build": "build-03",
+  "state": "kept",
+  "worker": "maker",
+  "observed": "Fictional example. The courier waited."
+}
